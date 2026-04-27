@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/rrthomas/libpaper"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later AND LicenseRef-Public-Domain AND GPL-3.0-or-later AND LGPL-2.0-or-later AND FSFAP AND MIT"
+          }
+        }
+      ],
+      "name": "libpaper",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libpaper"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.2.6-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "066532ed2050b7b344440139de3385502214d1df3d7515eae4d77281c733f5de"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "87ef0140a8160664a9b852d3972ba79831948d4e5ecf3529a42becb4dc4dfdb3"
+        }
+      ],
+      "purl": "pkg:rpm/libpaper@2.2.6-1",
+      "type": "library",
+      "version": "2.2.6-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "500d39dc58768ee09688738c8b5bfe07640ba2fd6c25a6dc78810eb69c719e93"
+        }
+      ],
+      "name": "libpaper-2.2.6.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://github.com/rrthomas/libpaper/releases/download/v2.2.6/libpaper-2.2.6.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libpaper-2.2.6.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/rrthomas/libpaper"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "LGPL-2.1-or-later AND LicenseRef-Public-Domain AND GPL-3.0-or-later AND LGPL-2.0-or-later AND FSFAP AND MIT"
+          }
+        }
+      ],
+      "name": "libpaper",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libpaper"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "2.2.6-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "066532ed2050b7b344440139de3385502214d1df3d7515eae4d77281c733f5de"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "87ef0140a8160664a9b852d3972ba79831948d4e5ecf3529a42becb4dc4dfdb3"
+        }
+      ],
+      "purl": "pkg:rpm/libpaper@2.2.6-1",
+      "type": "library",
+      "version": "2.2.6-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

@@ -1,0 +1,42 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 1,
+    "total": 1
+  },
+  "items": [
+    {
+      "dst_name": "libpaper-2.2.6.tar.gz",
+      "gost12": "739873b8033fdb3f3c68eb44b6345c0960a5c9edf27d60fc552e93c3fb1aafd1",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "libpaper-2.2.6.tar.gz",
+      "remote_url": "https://github.com/rrthomas/libpaper/releases/download/v2.2.6/libpaper-2.2.6.tar.gz",
+      "sha256": "500d39dc58768ee09688738c8b5bfe07640ba2fd6c25a6dc78810eb69c719e93",
+      "size": 1345476,
+      "token": "https://github.com/rrthomas/libpaper/releases/download/v2.2.6/libpaper-2.2.6.tar.gz",
+      "wanted": "libpaper-2.2.6.tar.gz"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "libpaper",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "2.2.6-1",
+    "name": "libpaper",
+    "release": "1",
+    "version": "2.2.6"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "libpaper.spec",
+    "gost12": "25bdcabcc7b912ef7e5aac12e55b0f59fca87e76c763176e26b5c659d287fde2",
+    "preprocessed_sha256": "8b3f554c8ff4d98acace765a494fad68fad11474f6c979aae7b51923bccbccb4",
+    "sha256": "066532ed2050b7b344440139de3385502214d1df3d7515eae4d77281c733f5de"
+  }
+}
