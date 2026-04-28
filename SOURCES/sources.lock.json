@@ -35,8 +35,8 @@
   },
   "spec": {
     "file": "libpaper.spec",
-    "gost12": "25bdcabcc7b912ef7e5aac12e55b0f59fca87e76c763176e26b5c659d287fde2",
-    "preprocessed_sha256": "8b3f554c8ff4d98acace765a494fad68fad11474f6c979aae7b51923bccbccb4",
-    "sha256": "066532ed2050b7b344440139de3385502214d1df3d7515eae4d77281c733f5de"
+    "gost12": "575c025c4f424776a2137bb0c6e378549370385d98ca7652b60d3aaf36ffa7e6",
+    "preprocessed_sha256": "3dff090525b168d5c3f142e049167477042e0c8f9fc88c8ee0915ccc1974d0b1",
+    "sha256": "31a797e80437a2aedb7e7e317c458a7cfcb9983c73398dd9fc3087966c0b70f2"
   }
 }

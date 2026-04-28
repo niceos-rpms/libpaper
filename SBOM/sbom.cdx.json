@@ -27,11 +27,11 @@
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "066532ed2050b7b344440139de3385502214d1df3d7515eae4d77281c733f5de"
+          "value": "31a797e80437a2aedb7e7e317c458a7cfcb9983c73398dd9fc3087966c0b70f2"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "87ef0140a8160664a9b852d3972ba79831948d4e5ecf3529a42becb4dc4dfdb3"
+          "value": "e5f40699947b56f105cc31687043d648285d0f4ee8109af3db2e616c5b63b521"
         }
       ],
       "purl": "pkg:rpm/libpaper@2.2.6-1",
@@ -94,11 +94,11 @@
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "066532ed2050b7b344440139de3385502214d1df3d7515eae4d77281c733f5de"
+          "value": "31a797e80437a2aedb7e7e317c458a7cfcb9983c73398dd9fc3087966c0b70f2"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "87ef0140a8160664a9b852d3972ba79831948d4e5ecf3529a42becb4dc4dfdb3"
+          "value": "e5f40699947b56f105cc31687043d648285d0f4ee8109af3db2e616c5b63b521"
         }
       ],
       "purl": "pkg:rpm/libpaper@2.2.6-1",
