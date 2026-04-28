@@ -16,7 +16,7 @@
       "gettext"
     ],
     "Requires": [
-      "libpaper = 2.2.6-1"
+      "libpaper = 2.2.7-1"
     ]
   },
   "generator": {
@@ -25,7 +25,7 @@
     "version": "4.0"
   },
   "identifiers": {
-    "purl_rpm": "pkg:rpm/libpaper@2.2.6-1"
+    "purl_rpm": "pkg:rpm/libpaper@2.2.7-1"
   },
   "language_ecosystems": {
     "pypi": {
@@ -36,12 +36,12 @@
   },
   "last_diff_summary": {
     "has_changes": true,
-    "sources_added": 0,
+    "sources_added": 1,
     "sources_changed_same_name": 0,
-    "sources_removed": 0,
+    "sources_removed": 1,
     "spec_changed": true
   },
-  "lock_sha256": "e5f40699947b56f105cc31687043d648285d0f4ee8109af3db2e616c5b63b521",
+  "lock_sha256": "461e928293ee42ee4f9355bec1f9720068ebb9488eeca89e5e46e4737ec7ee45",
   "metadata_format": 2,
   "package_dir": "libpaper",
   "package_dir_policy": "spec-basename",
@@ -63,16 +63,16 @@
   "sources": {
     "items": [
       {
-        "dst_name": "libpaper-2.2.6.tar.gz",
-        "gost12": "739873b8033fdb3f3c68eb44b6345c0960a5c9edf27d60fc552e93c3fb1aafd1",
+        "dst_name": "libpaper-2.2.7.tar.gz",
+        "gost12": "f0aa5fce8885a2f4cdf5ccbdb10e1cc249cd6f69fdd2c3b0e18daf3a1f429fc0",
         "index": 0,
         "kind": "Source",
-        "pool_path": "libpaper-2.2.6.tar.gz",
-        "remote_url": "https://github.com/rrthomas/libpaper/releases/download/v2.2.6/libpaper-2.2.6.tar.gz",
-        "sha256": "500d39dc58768ee09688738c8b5bfe07640ba2fd6c25a6dc78810eb69c719e93",
-        "size": 1345476,
-        "token": "https://github.com/rrthomas/libpaper/releases/download/v2.2.6/libpaper-2.2.6.tar.gz",
-        "wanted": "libpaper-2.2.6.tar.gz"
+        "pool_path": "libpaper-2.2.7.tar.gz",
+        "remote_url": "https://github.com/rrthomas/libpaper/releases/download/v2.2.7/libpaper-2.2.7.tar.gz",
+        "sha256": "3925401edf1eda596277bc2485e050b704fd7f364f257c874b0c40ac5aa627c0",
+        "size": 1347036,
+        "token": "https://github.com/rrthomas/libpaper/releases/download/v2.2.7/libpaper-2.2.7.tar.gz",
+        "wanted": "libpaper-2.2.7.tar.gz"
       }
     ],
     "patches_total": 0,
@@ -81,16 +81,16 @@
   },
   "spec": {
     "epoch": null,
-    "evr": "2.2.6-1",
-    "gost12": "575c025c4f424776a2137bb0c6e378549370385d98ca7652b60d3aaf36ffa7e6",
+    "evr": "2.2.7-1",
+    "gost12": "360a9c4764b03eaedd969c6648d27afafa950ec41475d12ce27ac750c69c08e9",
     "license": "LGPL-2.1-or-later AND LicenseRef-Public-Domain AND GPL-3.0-or-later AND LGPL-2.0-or-later AND FSFAP AND MIT",
     "name_tag": "libpaper",
-    "preprocessed_sha256": "3dff090525b168d5c3f142e049167477042e0c8f9fc88c8ee0915ccc1974d0b1",
+    "preprocessed_sha256": "8ee2045e483ab0de366702d318a48462bfbd556ae0e3bfc3313b2b18bd1089f8",
     "release": "1",
-    "sha256": "31a797e80437a2aedb7e7e317c458a7cfcb9983c73398dd9fc3087966c0b70f2",
+    "sha256": "13e8e185bba8d7fb58aaef6a7a89cdf40ce43718ead41b6e6b5ba68aab04b6e4",
     "summary": "Library for handling paper sizes",
     "url": "https://github.com/rrthomas/libpaper",
-    "version": "2.2.6"
+    "version": "2.2.7"
   },
   "upstream_hints": {
     "github": [
