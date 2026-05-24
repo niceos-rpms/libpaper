@@ -23,29 +23,29 @@
         },
         {
           "name": "niceos:evr",
-          "value": "2.2.7-1"
+          "value": "2.2.8-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "13e8e185bba8d7fb58aaef6a7a89cdf40ce43718ead41b6e6b5ba68aab04b6e4"
+          "value": "2d12e578104cd8c39b740aee1ccd91fe41756c9789f0884a523b559f18a4b75a"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "461e928293ee42ee4f9355bec1f9720068ebb9488eeca89e5e46e4737ec7ee45"
+          "value": "c9f3e2519c664debe980733d873259beed22566975ad9ee009b5f8f9104dbe12"
         }
       ],
-      "purl": "pkg:rpm/libpaper@2.2.7-1",
+      "purl": "pkg:rpm/libpaper@2.2.8-1",
       "type": "library",
-      "version": "2.2.7-1"
+      "version": "2.2.8-1"
     },
     {
       "hashes": [
         {
           "alg": "SHA-256",
-          "content": "3925401edf1eda596277bc2485e050b704fd7f364f257c874b0c40ac5aa627c0"
+          "content": "1e330571690191874eca415ec76889dd11bab9887a2302d6a3665cd081c4d77b"
         }
       ],
-      "name": "libpaper-2.2.7.tar.gz",
+      "name": "libpaper-2.2.8.tar.gz",
       "properties": [
         {
           "name": "niceos:source_kind",
@@ -57,11 +57,11 @@
         },
         {
           "name": "niceos:source_token",
-          "value": "https://github.com/rrthomas/libpaper/releases/download/v2.2.7/libpaper-2.2.7.tar.gz"
+          "value": "https://github.com/rrthomas/libpaper/releases/download/v2.2.8/libpaper-2.2.8.tar.gz"
         },
         {
           "name": "niceos:pool_path",
-          "value": "libpaper-2.2.7.tar.gz"
+          "value": "libpaper-2.2.8.tar.gz"
         }
       ],
       "type": "file"
@@ -90,20 +90,20 @@
         },
         {
           "name": "niceos:evr",
-          "value": "2.2.7-1"
+          "value": "2.2.8-1"
         },
         {
           "name": "niceos:spec_sha256",
-          "value": "13e8e185bba8d7fb58aaef6a7a89cdf40ce43718ead41b6e6b5ba68aab04b6e4"
+          "value": "2d12e578104cd8c39b740aee1ccd91fe41756c9789f0884a523b559f18a4b75a"
         },
         {
           "name": "niceos:lock_sha256",
-          "value": "461e928293ee42ee4f9355bec1f9720068ebb9488eeca89e5e46e4737ec7ee45"
+          "value": "c9f3e2519c664debe980733d873259beed22566975ad9ee009b5f8f9104dbe12"
         }
       ],
-      "purl": "pkg:rpm/libpaper@2.2.7-1",
+      "purl": "pkg:rpm/libpaper@2.2.8-1",
       "type": "library",
-      "version": "2.2.7-1"
+      "version": "2.2.8-1"
     },
     "tools": [
       {

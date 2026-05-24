@@ -1,6 +1,6 @@
 {
   "actions": [
-    "source_added:libpaper-2.2.7.tar.gz",
+    "source_added:libpaper-2.2.8.tar.gz",
     "sources_sha256_written",
     "sources_gost_written",
     "lock_written",
@@ -16,8 +16,8 @@
       },
       "evr": {
         "changed": true,
-        "new": "2.2.7-1",
-        "old": "2.2.6-1"
+        "new": "2.2.8-1",
+        "old": "2.2.7-1"
       },
       "name": {
         "changed": false,
@@ -31,30 +31,30 @@
       },
       "version": {
         "changed": true,
-        "new": "2.2.7",
-        "old": "2.2.6"
+        "new": "2.2.8",
+        "old": "2.2.7"
       }
     },
     "sources": {
       "added": [
-        "libpaper-2.2.7.tar.gz"
+        "libpaper-2.2.8.tar.gz"
       ],
       "changed_same_name": [],
       "kind_or_index_changed": [],
       "new_total": 1,
       "old_total": 1,
       "removed": [
-        "libpaper-2.2.6.tar.gz"
+        "libpaper-2.2.7.tar.gz"
       ],
       "unchanged": []
     },
     "spec": {
       "changed_vs_dst": false,
       "changed_vs_lock": true,
-      "dst_sha256": "13e8e185bba8d7fb58aaef6a7a89cdf40ce43718ead41b6e6b5ba68aab04b6e4",
+      "dst_sha256": "2d12e578104cd8c39b740aee1ccd91fe41756c9789f0884a523b559f18a4b75a",
       "exists_in_core": true,
-      "new_sha256": "13e8e185bba8d7fb58aaef6a7a89cdf40ce43718ead41b6e6b5ba68aab04b6e4",
-      "old_lock_sha256": "31a797e80437a2aedb7e7e317c458a7cfcb9983c73398dd9fc3087966c0b70f2"
+      "new_sha256": "2d12e578104cd8c39b740aee1ccd91fe41756c9789f0884a523b559f18a4b75a",
+      "old_lock_sha256": "13e8e185bba8d7fb58aaef6a7a89cdf40ce43718ead41b6e6b5ba68aab04b6e4"
     },
     "spec_file": "libpaper.spec",
     "status": "existing"
@@ -67,5 +67,5 @@
   },
   "mode": "update",
   "package": "libpaper",
-  "run_id": "20260428T124508Z"
+  "run_id": "20260524T173329Z"
 }
