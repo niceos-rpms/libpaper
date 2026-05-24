@@ -1,5 +1,5 @@
 Name:               libpaper
-Version:            2.2.7
+Version:            2.2.8
 Release:            1%{?dist}
 Summary:            Library for handling paper sizes
 Summary(ru):        Библиотека для работы с размерами бумаги
@@ -68,6 +68,15 @@ build software against libpaper.
 %{_libdir}/libpaper.so
 
 %changelog
+* Sun May 24 2026 NiceOS Team <support@niceos.ru> - 2.2.8-1
+- EN: - Update libpaper to 2.2.8.
+- Upstream fixes the long-standing C4 envelope size typo.
+- No ABI/API changes or security fixes were reported in the release notes.
+- RU: - Обновить libpaper до 2.2.8.
+- В upstream исправлена давняя опечатка в размере конверта C4.
+- В релиз-нотах не выявлено признаков ABI/API-изменений или security-исправлений.
+
+
 * Tue Apr 28 2026 NiceOS Team <support@niceos.ru> - 2.2.7-1
 - EN: - Update to version 2.2.7 with support for Chinese standard paper sizes (D series, and ZL envelope)
 - RU: - Обновление до версии 2.2.7 с поддержкой китайских стандартных размеров бумаги (серия D и конверты ZL)
